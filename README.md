@@ -144,3 +144,11 @@ In Vercel, the project's **Framework Preset** should be **Other**, with no build
 Accounts and data use [supabase-js](https://github.com/supabase/supabase-js) (MIT license), bundled in `js/vendor/supabase.js`
 and only downloaded once Supabase is configured.
 QR codes are generated with [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) by Kazuhiko Arase (MIT license), bundled in `js/vendor/qrcode.js`.
+
+---
+
+## 👩‍💻 Author
+
+**Riham Awol**: Full-Stack Developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Riham--Awol-181717?style=flat-square&logo=github)](https://github.com/Riham-Awol) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-E11D48?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-psi-five-pybfliaesh.vercel.app)
