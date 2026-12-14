@@ -1,5 +1,18 @@
+<div align="center">
+
 # Rebuild Ancharo
 
+**Fundraising and community website for the campaign to renew the city of Ancharo.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ancharo.vercel.app)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+🔗 **Live:** [ancharo.vercel.app](https://ancharo.vercel.app)
+
+</div>
+
+---
 A simple website for the campaign to raise money and renew the city of Ancharo.
 It is plain HTML, CSS and JavaScript, with no build step. It's hosted on **Vercel**: every push to GitHub redeploys it automatically.
 You can also just open `index.html` in a browser to preview it.
