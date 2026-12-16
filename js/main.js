@@ -28,10 +28,7 @@ const SUPPORTERS = [
 
 /* Impact calculator: what one unit of each thing costs (in the currency above). */
 const IMPACT = [
-  { cost: 250,   one: "set of textbooks for a student", many: "sets of textbooks for students", icon: "book" },
-  { cost: 500,   one: "new school desk",                many: "new school desks",               icon: "desk" },
-  { cost: 2000,  one: "metre of road drainage",         many: "metres of road drainage",        icon: "road" },
-  { cost: 15000, one: "solar street light",             many: "solar street lights",            icon: "light" },
+  { cost: 250, one: "set of textbooks for a student", many: "sets of textbooks for students", icon: "book" },
 ];
 
 /* Escape text before putting it into HTML. */
