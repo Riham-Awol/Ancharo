@@ -54,6 +54,8 @@
     if (data.session) enter(data.session.user);
     else { show("auth"); if (location.hash === "#signup") authTab("signup"); }
 
+    // "Failed to fetch" (Chrome), "Load failed" (Safari), "NetworkError" (Firefox): the server could not be reached
+    const isNetworkError = (err) => /failed to fetch|load failed|networkerror|network request failed/i.test(err && err.message || "");
     const phoneOf = (form) => live.normalizePhone(new FormData(form).get("phone"));
 
     /* ---------- sign in / create account ---------- */
@@ -75,6 +77,7 @@
       const { error } = await sb.auth.signInWithPassword({ email: live.phoneEmail(phone), password });
       busy(forms.signin, false);
       if (error) {
+        if (isNetworkError(error)) return say(authMsg, T("Cannot reach the account server right now. Please check your internet connection and try again in a few minutes."), "error");
         if (/not confirmed/i.test(error.message)) return say(authMsg, T("Your account exists but is not activated yet. Please ask a campaign admin to activate it."), "error");
         say(authMsg, /invalid login/i.test(error.message) ? T("Wrong phone number or password.") : error.message, "error");
         $("[data-signin-help]").hidden = !/invalid login/i.test(error.message);
@@ -95,6 +98,7 @@
       });
       busy(forms.signup, false);
       if (error) {
+        if (isNetworkError(error)) return say(authMsg, T("Cannot reach the account server right now. Please check your internet connection and try again in a few minutes."), "error");
         if (/already registered|already exists/i.test(error.message)) return say(authMsg, T("This phone number already has an account. Please sign in."), "error");
         if (/rate limit|confirm/i.test(error.message)) return say(authMsg, T("Sign-up is paused by a website setting. Please try again later. (Admins: turn off “Confirm email” in Supabase, see SETUP.md.)"), "error");
         return say(authMsg, error.message, "error");
